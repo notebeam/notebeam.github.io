@@ -1,1 +1,1 @@
-https://alike-mph-creature-additionally.trycloudflare.com
+https://api.trycloudflare.com
