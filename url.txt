@@ -1,1 +1,1 @@
-https://okay-oxygen-reach-friendship.trycloudflare.com
+https://api.trycloudflare.com
