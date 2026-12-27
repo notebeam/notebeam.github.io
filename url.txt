@@ -1,1 +1,1 @@
-https://eligibility-optics-mounting-eagle.trycloudflare.com
+https://api.trycloudflare.com
