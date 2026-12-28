@@ -1,1 +1,1 @@
-https://eden-argue-weights-standings.trycloudflare.com
+https://api.trycloudflare.com
