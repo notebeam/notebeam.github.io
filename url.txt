@@ -1,1 +1,1 @@
-https://double-regime-hostels-gsm.trycloudflare.com
+https://api.trycloudflare.com
