@@ -1,1 +1,1 @@
-https://vitamins-bonus-participated-fusion.trycloudflare.com
+https://api.trycloudflare.com
