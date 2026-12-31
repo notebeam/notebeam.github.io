@@ -1,1 +1,1 @@
-https://build-exists-straight-jets.trycloudflare.com
+https://api.trycloudflare.com
