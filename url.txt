@@ -1,1 +1,1 @@
-https://rochester-research-race-logan.trycloudflare.com
+https://api.trycloudflare.com
