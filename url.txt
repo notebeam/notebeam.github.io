@@ -1,1 +1,1 @@
-https://routers-called-rush-buses.trycloudflare.com
+https://api.trycloudflare.com
