@@ -1,1 +1,1 @@
-https://contracts-presently-discussing-generation.trycloudflare.com
+https://api.trycloudflare.com
